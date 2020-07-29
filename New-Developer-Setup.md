@@ -26,5 +26,4 @@ Install Visual Studio 2017. Usually the LTAP Admin will do this, but if you are 
     2. Make sure the check boxes for the chrome extension, and the McAfee are unchecked. Then click the button to download Acrobat Reader(you don't need to download the pro-version).
     3. Follow the onscreen directions to run the installer once the installer is downloaded(or go to your downloads folder and double click the installer that was downloaded). Follow the installer directions. Don't change any of the suggested installation paths.
 
-Once these steps are complete, the packages for the tams4a.sln should be up to date. You can then click the "Start" button in Visual Studio to run the project in the debugger.
-    5. Cl
+Once these steps are complete, the packages for the tams4a.sln should be up to date. You can then click the "Start" button in Visual Studio to run the project in the debugger. If this doesn't work, you can contact Derek Smith at dportersmith14@gmail.com (developer in 2020). 
